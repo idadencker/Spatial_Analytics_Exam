@@ -1,5 +1,5 @@
 # Spatial Analytics Exam 2024: Comparative Analysis of Public Playground Access in Four Danish Municipalities
-
+ 
 
 ## Introduction
 This repository contains code and data for the project: Comparative Analysis of Public Playground Access in Four Danish Municipalities. <br>
